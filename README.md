@@ -12,6 +12,8 @@ I this website project I demonstrated skills such as:
 Challenges encountered
 - I initially faced a challenge when creating relative links between homepage and the recipe pages.
 - I also faced a challenge  when referencing the images because of incorrect file paths
+
+
 Fixes
 - I corrected the relative links by looking at the folder structure and determined where the recipes where in the project folder.
 - I corrected the image referencing problem by putting all the images under one file called images in the recipe folder.
